@@ -4,4 +4,4 @@ a [minimal example of Kubernetes configuration](https://github.com/Project-MTee/
 Please note that the included configuration files are suitable for deployment as-is.
 
 A demo of the environment is available publicly at [https://mt.cs.ut.ee](https://mt.cs.ut.ee) and is hosted using the
-infrastructure of the [High Performace Computing Center](https://hpc.ut.ee) of the University of Tartu.
+infrastructure of the [High Performance Computing Center](https://hpc.ut.ee) of the University of Tartu.
