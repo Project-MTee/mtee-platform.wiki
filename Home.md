@@ -1,5 +1,3 @@
-# MTee platform documentation
-
 This Wiki provides documentation of the deployment configuration to set up and run the MTee platform. To accompany
 the documentation, we have provided
 a [minimal example of Kubernetes configuration](https://github.com/Project-MTee/mtee-platform) to illustrate the setup.
