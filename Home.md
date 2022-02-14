@@ -7,8 +7,8 @@ The documentation covers the following parts:
 
 - [The datasets and data preparation](1.-Training-Data)
 - [Machine translation model training](2.-Training-Workflow)
-- [The software components of the platform](3.-Architecture-and-Components.md)
-- [Platform deployment configuration, performance and requirements](4.-Deployment.md)
+- [The software components of the platform](3.-Architecture-and-Components)
+- [Platform deployment configuration, performance and requirements](4.-Deployment)
 
 Additionally, to accompany the documentation, we have provided
 a [minimal example of Kubernetes configuration](https://github.com/Project-MTee/mtee-platform) to illustrate the setup.
