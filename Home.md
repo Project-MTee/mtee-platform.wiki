@@ -9,6 +9,7 @@ The documentation covers the following parts:
 - [Machine translation model training](2.-Training-Workflow)
 - [The software components of the platform](3.-Architecture-and-Components)
 - [Platform deployment configuration, performance and requirements](4.-Deployment)
+- [Software Bill of Materials (SBOM)](5.-Software-Bill-of-Materials)
 
 Additionally, to accompany the documentation, we have provided
 a [minimal example of Kubernetes configuration](https://github.com/Project-MTee/mtee-platform) to illustrate the setup.
